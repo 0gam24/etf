@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-15T05:21:45.563Z",
-  "sourceBaseDate": "20261112",
+  "generatedAt": "2026-11-22T05:37:29.376Z",
+  "sourceBaseDate": "20261119",
   "count": 1190,
   "byCode": {
     "100910": "kiwoom-krx100",
@@ -163,7 +163,6 @@
     "243890": "tiger-200energyleverage",
     "244580": "kodex-biotech",
     "244620": "kodex-plus",
-    "244660": "kodex-plus-244660",
     "244670": "kodex-plus-244670",
     "245340": "tiger-us30",
     "245350": "tiger-30",
@@ -318,7 +317,6 @@
     "316300": "ace-reit",
     "316670": "kiwoom-kosdaq150",
     "319640": "tiger-h-319640",
-    "321410": "kodex-h-321410",
     "322400": "hanaro-e",
     "322410": "hanaro-k",
     "325010": "kodex-325010",
@@ -1192,7 +1190,9 @@
     "0260F0": "ibk-bond-blend50",
     "0261H0": "kodex-us-nasdaq100us-treasury-blend50",
     "0262B0": "tiger-200covered-callactive",
-    "0262Y0": "sol-200covered-callactive"
+    "0262Y0": "sol-200covered-callactive",
+    "0269M0": "rise-27-11-corporate-bondaa-plusactive",
+    "0269N0": "rise-ustop10-0269n0"
   },
   "bySlug": {
     "kiwoom-krx100": {
@@ -1835,10 +1835,6 @@
       "code": "244620",
       "name": "KODEX 모멘텀Plus"
     },
-    "kodex-plus-244660": {
-      "code": "244660",
-      "name": "KODEX 퀄리티Plus"
-    },
     "kodex-plus-244670": {
       "code": "244670",
       "name": "KODEX 밸류Plus"
@@ -2454,10 +2450,6 @@
     "tiger-h-319640": {
       "code": "319640",
       "name": "TIGER 골드선물(H)"
-    },
-    "kodex-h-321410": {
-      "code": "321410",
-      "name": "KODEX 멀티에셋하이인컴(H)"
     },
     "hanaro-e": {
       "code": "322400",
@@ -5954,6 +5946,14 @@
     "sol-200covered-callactive": {
       "code": "0262Y0",
       "name": "SOL 200커버드콜액티브"
+    },
+    "rise-27-11-corporate-bondaa-plusactive": {
+      "code": "0269M0",
+      "name": "RISE 27-11 회사채(AA-이상)액티브"
+    },
+    "rise-ustop10-0269n0": {
+      "code": "0269N0",
+      "name": "RISE 미국초대형주TOP10"
     }
   }
 }

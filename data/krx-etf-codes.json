@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-11-15T05:21:45.395Z",
-  "baseDate": "20261112",
+  "fetchedAt": "2026-11-22T05:37:29.209Z",
+  "baseDate": "20261119",
   "count": 1190,
   "byShortcode": {
     "100910": {
@@ -803,11 +803,6 @@
       "issueCode": "KR7244620001",
       "name": "KODEX 모멘텀Plus"
     },
-    "244660": {
-      "shortcode": "244660",
-      "issueCode": "KR7244660007",
-      "name": "KODEX 퀄리티Plus"
-    },
     "244670": {
       "shortcode": "244670",
       "issueCode": "KR7244670006",
@@ -1577,11 +1572,6 @@
       "shortcode": "319640",
       "issueCode": "KR7319640009",
       "name": "TIGER 골드선물(H)"
-    },
-    "321410": {
-      "shortcode": "321410",
-      "issueCode": "KR7321410003",
-      "name": "KODEX 멀티에셋하이인컴(H)"
     },
     "322400": {
       "shortcode": "322400",
@@ -5913,6 +5903,16 @@
       "issueCode": "KR70262Y0007",
       "name": "SOL 200커버드콜액티브"
     },
+    "0269M0": {
+      "shortcode": "0269M0",
+      "issueCode": "KR70269M0004",
+      "name": "RISE 27-11 회사채(AA-이상)액티브"
+    },
+    "0269N0": {
+      "shortcode": "0269N0",
+      "issueCode": "KR70269N0003",
+      "name": "RISE 미국초대형주TOP10"
+    },
     "069500": {
       "shortcode": "069500",
       "issueCode": "KR7069500007",
@@ -7625,6 +7625,16 @@
       "issueCode": "KR70262Y0007",
       "name": "SOL 200커버드콜액티브"
     },
+    "KR70269M0004": {
+      "shortcode": "0269M0",
+      "issueCode": "KR70269M0004",
+      "name": "RISE 27-11 회사채(AA-이상)액티브"
+    },
+    "KR70269N0003": {
+      "shortcode": "0269N0",
+      "issueCode": "KR70269N0003",
+      "name": "RISE 미국초대형주TOP10"
+    },
     "KR7069500007": {
       "shortcode": "069500",
       "issueCode": "KR7069500007",
@@ -8465,11 +8475,6 @@
       "issueCode": "KR7244620001",
       "name": "KODEX 모멘텀Plus"
     },
-    "KR7244660007": {
-      "shortcode": "244660",
-      "issueCode": "KR7244660007",
-      "name": "KODEX 퀄리티Plus"
-    },
     "KR7244670006": {
       "shortcode": "244670",
       "issueCode": "KR7244670006",
@@ -9239,11 +9244,6 @@
       "shortcode": "319640",
       "issueCode": "KR7319640009",
       "name": "TIGER 골드선물(H)"
-    },
-    "KR7321410003": {
-      "shortcode": "321410",
-      "issueCode": "KR7321410003",
-      "name": "KODEX 멀티에셋하이인컴(H)"
     },
     "KR7322400003": {
       "shortcode": "322400",
@@ -13578,6 +13578,16 @@
       "name": "SOL 200커버드콜액티브"
     },
     {
+      "shortcode": "0269M0",
+      "issueCode": "KR70269M0004",
+      "name": "RISE 27-11 회사채(AA-이상)액티브"
+    },
+    {
+      "shortcode": "0269N0",
+      "issueCode": "KR70269N0003",
+      "name": "RISE 미국초대형주TOP10"
+    },
+    {
       "shortcode": "069500",
       "issueCode": "KR7069500007",
       "name": "KODEX 200"
@@ -14418,11 +14428,6 @@
       "name": "KODEX 모멘텀Plus"
     },
     {
-      "shortcode": "244660",
-      "issueCode": "KR7244660007",
-      "name": "KODEX 퀄리티Plus"
-    },
-    {
       "shortcode": "244670",
       "issueCode": "KR7244670006",
       "name": "KODEX 밸류Plus"
@@ -15191,11 +15196,6 @@
       "shortcode": "319640",
       "issueCode": "KR7319640009",
       "name": "TIGER 골드선물(H)"
-    },
-    {
-      "shortcode": "321410",
-      "issueCode": "KR7321410003",
-      "name": "KODEX 멀티에셋하이인컴(H)"
     },
     {
       "shortcode": "322400",
