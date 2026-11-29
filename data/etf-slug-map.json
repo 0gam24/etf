@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-22T05:37:29.376Z",
-  "sourceBaseDate": "20261119",
-  "count": 1190,
+  "generatedAt": "2026-11-29T06:08:15.214Z",
+  "sourceBaseDate": "20261126",
+  "count": 1191,
   "byCode": {
     "100910": "kiwoom-krx100",
     "101280": "kodex-japantopix100",
@@ -992,7 +992,6 @@
     "0118Z0": "ace-usaitechactive",
     "0119H0": "kodex-28-12-corporate-bondaa-plusactive",
     "0120J0": "bnk-0120j0",
-    "0122W0": "rise-26-11-corporate-bondaa-plusactive",
     "0123G0": "tiger-usaismr",
     "0123S0": "hanaro-26-12-aaplusactive",
     "0127M0": "ace-usactive",
@@ -1192,7 +1191,9 @@
     "0262B0": "tiger-200covered-callactive",
     "0262Y0": "sol-200covered-callactive",
     "0269M0": "rise-27-11-corporate-bondaa-plusactive",
-    "0269N0": "rise-ustop10-0269n0"
+    "0269N0": "rise-ustop10-0269n0",
+    "0270V0": "plus-globalaiinfrastructureactive",
+    "0271B0": "tiger-globalllmactive"
   },
   "bySlug": {
     "kiwoom-krx100": {
@@ -5151,10 +5152,6 @@
       "code": "0120J0",
       "name": "BNK 카카오그룹포커스"
     },
-    "rise-26-11-corporate-bondaa-plusactive": {
-      "code": "0122W0",
-      "name": "RISE 26-11 회사채(AA-이상)액티브"
-    },
     "tiger-usaismr": {
       "code": "0123G0",
       "name": "TIGER 미국AI전력SMR"
@@ -5954,6 +5951,14 @@
     "rise-ustop10-0269n0": {
       "code": "0269N0",
       "name": "RISE 미국초대형주TOP10"
+    },
+    "plus-globalaiinfrastructureactive": {
+      "code": "0270V0",
+      "name": "PLUS 글로벌AI병목인프라액티브"
+    },
+    "tiger-globalllmactive": {
+      "code": "0271B0",
+      "name": "TIGER 글로벌LLM액티브"
     }
   }
 }
